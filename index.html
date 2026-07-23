@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111713" />
+    <meta name="description" content="Serica Estates — private lake and mountain residences, represented with discretion." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=Manrope:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+    <title>Serica Estates — Private Residences</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#accessible-content">Skip the cinematic experience</a>
+    <div id="app">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <header class="topbar">
+        <a class="brand" href="#arrival" data-jump="0" aria-label="Serica Estates, return to arrival">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 27V9l15-6 15 6v18l-15 6L3 27Zm5-3 10 4 10-4V12L18 8 8 12v12Zm5-1V13l5-2 5 2v10l-5 2-5-2Z"/></svg>
+          <span>SERICA<br />ESTATES</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="journey-nav">Journey <span>+</span></button>
+        <nav id="journey-nav" aria-label="Journey chapters">
+          <button data-jump="0">Arrival</button><button data-jump="0.21">Residence</button><button data-jump="0.43">Collection</button><button data-jump="0.65">Method</button><button data-jump="0.82">Perspective</button><button data-jump="1">Contact</button>
+        </nav>
+      </header>
+      <div class="progress" aria-hidden="true"><i></i><span>01</span><em>06</em></div>
+      <div class="sound-note" aria-hidden="true">A cinematic property journey</div>
+      <main id="spatial-copy" aria-label="Serica Estates cinematic journey">
+        <section class="spatial spatial--hero is-active" data-stage="0" id="arrival">
+          <p class="location">46° 38′ 02″ N<br />8° 02′ 20″ E</p><h1>Homes that<br />hold the horizon.</h1><p class="hero-detail">Private representation for exceptional<br />lake and mountain residences.</p><div class="scroll-cue"><span>Scroll to enter</span><i></i></div>
+        </section>
+        <section class="spatial spatial--about" data-stage="1">
+          <p class="engraving">EST. 2008 · ZÜRICH / COMO / ENGADIN</p><h2>We find the place<br />you thought<br /><i>didn’t exist.</i></h2><p class="body-copy">Serica is a private real estate practice for people who value architecture, provenance and time. Our work begins long before a property reaches the market.</p><dl><div><dt>€1.8B</dt><dd>transacted privately</dd></div><div><dt>41</dt><dd>markets reached</dd></div></dl>
+        </section>
+        <section class="spatial spatial--collection" data-stage="2">
+          <p class="window-type">A SMALL, CONSIDERED COLLECTION</p>
+          <article class="listing listing--one"><span>01 / LAKE COMO</span><h2>Villa Lario</h2><p>Bellagio, Italy · €18.4M</p><em>View residence ↗</em></article>
+          <article class="listing listing--two"><span>02 / GRAUBÜNDEN</span><h2>Haus Vela</h2><p>St. Moritz, Switzerland · Price on request</p><em>Private dossier ↗</em></article>
+          <article class="listing listing--three"><span>03 / TICINO</span><h2>Casa Ombra</h2><p>Ascona, Switzerland · €12.8M</p><em>View residence ↗</em></article>
+        </section>
+        <section class="spatial spatial--method" data-stage="3"><p class="sunlight">ACQUIRE · POSITION · STEWARD</p><h2>A quieter way<br />to move.</h2><ol><li><b>01</b><span><strong>Listen</strong>We understand the life a property needs to hold.</span></li><li><b>02</b><span><strong>Search</strong>Our network reveals what the market cannot.</span></li><li><b>03</b><span><strong>Close</strong>One senior advisor stays beside you to the key.</span></li></ol></section>
+        <section class="spatial spatial--quote" data-stage="4"><blockquote>“They did not sell us a house.<br />They understood where<br /><i>our life was going.</i>”</blockquote><p>— ELENA & MATTEO R. · MILAN</p><div class="press"><span>MONOCLE</span><span>AD</span><span>FT WEEKEND</span><span>DEZEEN</span></div></section>
+        <section class="spatial spatial--contact" data-stage="5"><p class="address-line">THE TERRACE · TWILIGHT · 20:47</p><h2>Some places<br />change your<br /><i>coordinates.</i></h2><a href="mailto:private@serica.estate">Begin a private conversation <span>↗</span></a><div class="footer-world"><span>SERICA ESTATES</span><p>Zürich · Como · Engadin<br />+41 44 555 01 08 · private@serica.estate</p><p>Instagram · LinkedIn<br />Privacy · Legal · Asset credits</p><em>© 2026</em></div></section>
+      </main>
+      <aside id="loading" aria-live="polite"><span>Composing the landscape</span><i><b></b></i><em>0%</em></aside><button id="quality" type="button" aria-label="Toggle rendering quality">HQ</button>
+    </div>
+    <article id="accessible-content" class="sr-only" aria-label="Website content"><h1>Serica Estates</h1><p>Private representation for exceptional lake and mountain residences.</p><h2>About</h2><p>Established in 2008, Serica is a private real estate practice for people who value architecture, provenance and time. €1.8 billion transacted privately across 41 markets.</p><h2>Services</h2><p>We acquire, position and steward exceptional residences. We listen, search our private network and guide every closing through one senior advisor.</p><h2>Selected residences</h2><ul><li>Villa Lario, Bellagio, Italy — €18.4M</li><li>Haus Vela, St. Moritz, Switzerland — price on request</li><li>Casa Ombra, Ascona, Switzerland — €12.8M</li></ul><h2>Contact</h2><p><a href="mailto:private@serica.estate">private@serica.estate</a> · +41 44 555 01 08 · Zürich, Como and Engadin.</p></article>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
